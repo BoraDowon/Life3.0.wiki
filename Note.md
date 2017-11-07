@@ -40,6 +40,6 @@ Returns the response.
             response = None
             return response
 
-    def process_response(self, request, response):
-        print('process_response: ', request.path)
-        return response
+        def process_response(self, request, response):
+            print('process_response: ', request.path)
+            return response
