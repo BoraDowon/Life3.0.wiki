@@ -12,6 +12,7 @@ Calls self.get_response(request) to get the response from later middleware and t
 Calls self.process_response(request, response) (if defined).
 Returns the response.
 
+
 from django.http import HttpRequest
 from django.http import HttpResponse
 
